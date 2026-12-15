@@ -2,7 +2,7 @@ public class Usuario {
 
     private String nome;
     private String email;
-    final int matricula;
+    private final int matricula;
     private Setor setor;
 
     public Usuario(String nome, String email, int matricula) {
@@ -11,10 +11,10 @@ public class Usuario {
         this.matricula = matricula;
     }
 
-    public Usuario(int matricula, String nome, String email, Setor setor) {
-        this.matricula = matricula;
+    public Usuario(String nome, String email, int matricula, Setor setor) {
         this.nome = nome;
         this.email = email;
+        this.matricula = matricula;
         this.setor = setor;
     }
 
